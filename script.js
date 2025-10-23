@@ -7,7 +7,8 @@ function createCharakter(name, rola){
         equipment: {
             weapon: "",
             armor: "",
-            items: []
+            items: [],
+            opis: ""
         }
     }
 }
@@ -28,6 +29,10 @@ function levelUp(charakter){
     charakter.level = Poziom +1
 }
 
+function characterDescription(charakter){
+    charakter.opis.push()
+}
+
 
 const myCharakter = createCharakter("Juri", "Ryzerz")
 
@@ -37,7 +42,7 @@ learnSkill(myCharakter, "skok")
 
 levelUp(myCharakter)
 
-
+characterDescription(character)
 
 console.log(myCharakter);
 
